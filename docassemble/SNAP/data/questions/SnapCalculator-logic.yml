@@ -17,6 +17,7 @@ features:
   css: 
     - snap.css
     - bootstrap.min.css
+    - choice_spacing.css
   #hide navbar: True 
   debug: False
 ---
