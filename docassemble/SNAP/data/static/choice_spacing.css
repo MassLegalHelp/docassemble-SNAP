@@ -1,0 +1,7 @@
+/* docassemble 1.10+ draws the radio dot / checkbox as a 16px icon at the
+   button's left padding, then starts the label at a fixed 2rem, leaving the
+   icon almost touching the text. Give the label room after the icon.
+   Has no effect on docassemble 1.9, which does not use .dalabelauty. */
+label.dalabelauty {
+  padding-left: calc(var(--bs-btn-padding-x, 0.75rem) + 16px + 0.6rem);
+}
